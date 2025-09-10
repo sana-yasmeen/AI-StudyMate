@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swecha Corpus - Login</title>
+    <link rel="stylesheet" href="login-styles.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h1>LOGIN</h1>
+        <div class="head-icon">
+            <img src="https://via.placeholder.com/100" alt="Swecha Icon">
+        </div>
+        
+        <div class="login-options">
+            <button id="otp-tab" class="active">Login with OTP</button>
+            <button id="password-tab">Login with Password</button>
+        </div>
+
+        <form id="login-form">
+            <div id="otp-form" class="form-group active">
+                <input type="tel" id="phone-number" placeholder="Enter your registered phone number" required>
+                <input type="text" id="otp" placeholder="Enter OTP">
+                <button type="submit">Send OTP</button>
+            </div>
+            
+            <div id="password-form" class="form-group">
+                <input type="text" id="username" placeholder="Enter your username">
+                <input type="password" id="password" placeholder="Enter your password">
+                <button type="submit">Login</button>
+            </div>
+        </form>
+
+        <p class="signup-link">Don't have an Account ? <a href="#">Sign Up</a></p>
+    </div>
+
+    <script src="login-script.js"></script>
+</body>
+</html>

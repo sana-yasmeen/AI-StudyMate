@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swecha Corpus - Video Contribution</title>
+    <link rel="stylesheet" href="form-styles.css">
+</head>
+<body>
+    <div class="back-link">
+        <a href="places-fields.html">← Back</a>
+    </div>
+
+    <div class="form-container">
+        <h1>Video Content</h1>
+        <p>Record or upload video content related to Places.</p>
+
+        <form id="video-form">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description" rows="4"></textarea>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location">
+            
+            <div class="video-capture-section">
+                <button type="button" id="start-video">Start Video Recording</button>
+                <label for="video-upload" class="upload-label">or Upload Video Files</label>
+                <input type="file" id="video-upload" accept="video/*" style="display:none;">
+            </div>
+            
+            <div class="release-rights-group">
+                <p>Release Rights</p>
+                <input type="radio" id="rights-me" name="rights" value="me" required>
+                <label for="rights-me">This work is created by me and anyone is free to use it.</label>
+                
+                <input type="radio" id="rights-friends" name="rights" value="friends" required>
+                <label for="rights-friends">This work is created by my family/friends and I took permission to upload their work.</label>
+                
+                <input type="radio" id="rights-internet" name="rights" value="internet" required>
+                <label for="rights-internet">I downloaded this from the internet and/or I don't know if it is free to share.</label>
+            </div>
+
+            <button type="submit" id="submit-btn">Upload Content</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.categories-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #551a8b;
+    margin-bottom: 20px;
+}
+
+.field-item {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.field-item:hover {
+    background-color: #e0e0e0;
+}
+
+.field-info {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.field-info h2 {
+    margin: 0;
+    color: #551a8b;
+}
+
+.field-info p {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+.place-field-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
